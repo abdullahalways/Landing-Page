@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg, #8E44AD 0%, #4A90E2 100%);
+  color: white;
+  min-height: 100vh;
+}
+.header{
+  /* background-color: aqua; */
+  display: flex;
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+}
+#top{
+  font-size: 17px;
+  font-weight: 500;
+  position: relative;
+  top: 5px;
+  left: 140px;
+  cursor: pointer;
+}
+nav{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 40%;
+  position: absolute;
+  top: 16px;
+  right: 230px;
+  cursor: pointer;
+}
+#get-st{
+  border: 1px solid rgb(255, 255, 255);
+  padding: 1px 18px;
+  font-size: 14px;
+  position: absolute;
+  top: 14px;
+  right: 113px;
+  cursor: pointer;
+}
+.main-container{
+  display: flex;
+  justify-content: space-around;
+  padding: 0 100px;
+  align-items: center;
+  width: 100%;
+  height: 80vh;
+}
+#pricing{
+  background-color:#129012;
+  color: white ;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 8px 25px;border-radius: 16px;
+  font-size: 10px;
+  margin: 5px 0;
+  cursor: pointer;
+} 
+#fly{
+  font-size: 25px;
+  font-weight: 400;
+}
+.form{
+  background-color: white;
+  color: black;
+  width: 40%;
+  height: 60%;
+  margin: 30px;
+  padding: 10px 20px;
+}
+#sign{
+  font-size: 25px;
+  font-weight: 400;
+  padding: 5px 10px;
+}
+.form input{
+  border: none;
+  background-color: rgb(192 192 192 / 50%);
+  width: 93%;
+  height: 32px;
+  margin : 5px 10px;
+  padding: 0 5px;
+}
+.form input::placeholder{
+  padding-left: 10px;
+  font-family:'Times New Roman', Times, serif;
+}
+#register{
+  background-color: #4A90E2;
+  border: 1px solid #c0c0c0;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+}
+.footer{
+  text-align: center;
+  /* background-color: white; */
+  color: rgb(255, 255, 255);
+  position: absolute;
+  bottom: 10px;
+  left: 100px;
+}
